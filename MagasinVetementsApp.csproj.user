@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Views\Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\DashContainer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormAjoutClient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormAjoutFournisseur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormAjoutProduit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormCommande.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormProduitDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\FormVente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Views\Sign_up.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

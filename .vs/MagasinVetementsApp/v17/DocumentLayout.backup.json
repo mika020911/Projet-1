@@ -1,0 +1,780 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projetC#\\MagasinVetementsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formajoutclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formajoutclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\controller\\produitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:controller\\produitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|D:\\projetC#\\MagasinVetementsApp\\views\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\controller\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:controller\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|D:\\projetC#\\MagasinVetementsApp\\views\\dashcontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\dashcontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formajoutfournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formajoutfournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\controller\\commandecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:controller\\commandecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|D:\\projetC#\\MagasinVetementsApp\\views\\formvente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formvente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formvente.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formvente.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formvente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formvente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\controller\\ventecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:controller\\ventecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formcommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formcommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formproduitdetails.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formproduitdetails.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formproduitdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formproduitdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|D:\\projetC#\\MagasinVetementsApp\\views\\formproduitdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formproduitdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formcommande.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formcommande.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formajoutproduit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formajoutproduit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\controller\\fournisseurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:controller\\fournisseurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formajoutfournisseur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formajoutfournisseur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formajoutclient.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formajoutclient.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|D:\\projetC#\\MagasinVetementsApp\\views\\formajoutclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formajoutclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\dashcontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\dashcontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\config\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:config\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|D:\\projetC#\\MagasinVetementsApp\\views\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|D:\\projetC#\\MagasinVetementsApp\\views\\formcommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formcommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\models\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:models\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|D:\\projetC#\\MagasinVetementsApp\\views\\formajoutproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formajoutproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\dashcontainer.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\dashcontainer.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\formajoutproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\formajoutproduit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\controller\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:controller\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:models\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|D:\\projetC#\\MagasinVetementsApp\\views\\sign_up.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\sign_up.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\sign_up.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\sign_up.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\sign_up.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\sign_up.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projetC#\\MagasinVetementsApp\\obj\\Debug\\net472\\MagasinVetementsApp.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net472\\MagasinVetementsApp.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|d:\\projetc#\\magasinvetementsapp\\views\\login.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{11111111-1111-1111-1111-111111111111}|MagasinVetementsApp.csproj|solutionrelative:views\\login.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projetC||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projetC#\\MagasinVetementsApp\\Models\\ClientService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\ClientService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projetC#\\MagasinVetementsApp\\Models\\CommandeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\CommandeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormAjoutFournisseur.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutFournisseur.cs",
+              "RelativeDocumentMoniker": "Views\\FormAjoutFournisseur.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutFournisseur.cs",
+              "RelativeToolTip": "Views\\FormAjoutFournisseur.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAAWwEEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T12:38:39.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashContainer.cs [Design]",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\DashContainer.cs",
+              "RelativeDocumentMoniker": "Views\\DashContainer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\DashContainer.cs [Design]",
+              "RelativeToolTip": "Views\\DashContainer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T09:55:14.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:12:28.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Views\\Dashboard.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Views\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T04:34:14.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Views\\Dashboard.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\Dashboard.cs",
+              "RelativeToolTip": "Views\\Dashboard.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T05:58:31.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProduitController.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Controller\\ProduitController.cs",
+              "RelativeDocumentMoniker": "Controller\\ProduitController.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Controller\\ProduitController.cs",
+              "RelativeToolTip": "Controller\\ProduitController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAuwHAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T17:00:40.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CommandeController.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Controller\\CommandeController.cs",
+              "RelativeDocumentMoniker": "Controller\\CommandeController.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Controller\\CommandeController.cs",
+              "RelativeToolTip": "Controller\\CommandeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T17:43:27.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Controller\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controller\\DashboardController.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Controller\\DashboardController.cs",
+              "RelativeToolTip": "Controller\\DashboardController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwDYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T18:25:40.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormAjoutClient.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutClient.cs",
+              "RelativeDocumentMoniker": "Views\\FormAjoutClient.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutClient.cs",
+              "RelativeToolTip": "Views\\FormAjoutClient.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAAAWwBMBAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T12:37:04.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormVente.Designer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormVente.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\FormVente.Designer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormVente.Designer.cs",
+              "RelativeToolTip": "Views\\FormVente.Designer.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAWwGgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:38:56.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VenteController.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Controller\\VenteController.cs",
+              "RelativeDocumentMoniker": "Controller\\VenteController.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Controller\\VenteController.cs",
+              "RelativeToolTip": "Controller\\VenteController.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAAALgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:50:22.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormVente.cs [Design]",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormVente.cs",
+              "RelativeDocumentMoniker": "Views\\FormVente.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormVente.cs [Design]",
+              "RelativeToolTip": "Views\\FormVente.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:38:50.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormVente.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormVente.cs",
+              "RelativeDocumentMoniker": "Views\\FormVente.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormVente.cs",
+              "RelativeToolTip": "Views\\FormVente.cs",
+              "ViewState": "AgIAABgDAAAAAAAAAAAkwCcDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:38:22.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormCommande.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormCommande.cs",
+              "RelativeDocumentMoniker": "Views\\FormCommande.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormCommande.cs",
+              "RelativeToolTip": "Views\\FormCommande.cs",
+              "ViewState": "AgIAAI8BAAAAAAAAAAAwwJgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T11:47:34.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormAjoutProduit.Designer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutProduit.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\FormAjoutProduit.Designer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutProduit.Designer.cs",
+              "RelativeToolTip": "Views\\FormAjoutProduit.Designer.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAjwD8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T12:23:04.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormProduitDetails.Designer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormProduitDetails.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\FormProduitDetails.Designer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormProduitDetails.Designer.cs",
+              "RelativeToolTip": "Views\\FormProduitDetails.Designer.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwCgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T12:25:01.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormProduitDetails.cs [Design]",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormProduitDetails.cs",
+              "RelativeDocumentMoniker": "Views\\FormProduitDetails.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormProduitDetails.cs [Design]",
+              "RelativeToolTip": "Views\\FormProduitDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T17:46:58.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormProduitDetails.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormProduitDetails.cs",
+              "RelativeDocumentMoniker": "Views\\FormProduitDetails.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormProduitDetails.cs",
+              "RelativeToolTip": "Views\\FormProduitDetails.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwCMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T17:47:25.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormAjoutFournisseur.Designer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutFournisseur.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\FormAjoutFournisseur.Designer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutFournisseur.Designer.cs",
+              "RelativeToolTip": "Views\\FormAjoutFournisseur.Designer.cs",
+              "ViewState": "AgIAABYBAAAAAAAAAAAQwB4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T16:36:56.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormCommande.Designer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormCommande.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\FormCommande.Designer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormCommande.Designer.cs",
+              "RelativeToolTip": "Views\\FormCommande.Designer.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAjwH0AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T12:06:10.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormAjoutClient.cs [Design]",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutClient.cs",
+              "RelativeDocumentMoniker": "Views\\FormAjoutClient.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutClient.cs [Design]",
+              "RelativeToolTip": "Views\\FormAjoutClient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:18:59.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormAjoutClient.Designer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutClient.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\FormAjoutClient.Designer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutClient.Designer.cs",
+              "RelativeToolTip": "Views\\FormAjoutClient.Designer.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAWwPkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T16:36:34.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FournisseurController.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Controller\\FournisseurController.cs",
+              "RelativeDocumentMoniker": "Controller\\FournisseurController.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Controller\\FournisseurController.cs",
+              "RelativeToolTip": "Controller\\FournisseurController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAnwBgAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:05:50.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Controller\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controller\\AuthController.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Controller\\AuthController.cs",
+              "RelativeToolTip": "Controller\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T13:42:48.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Commande.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Models\\Commande.cs",
+              "RelativeDocumentMoniker": "Models\\Commande.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Models\\Commande.cs",
+              "RelativeToolTip": "Models\\Commande.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T11:47:26.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Client.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "Models\\Client.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Models\\Client.cs",
+              "RelativeToolTip": "Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T18:32:24.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DataBase.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\config\\DataBase.cs",
+              "RelativeDocumentMoniker": "config\\DataBase.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\config\\DataBase.cs",
+              "RelativeToolTip": "config\\DataBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T13:43:54.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DashContainer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\DashContainer.cs",
+              "RelativeDocumentMoniker": "Views\\DashContainer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\DashContainer.cs",
+              "RelativeToolTip": "Views\\DashContainer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwCQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T09:55:11.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\Login.cs",
+              "RelativeDocumentMoniker": "Views\\Login.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\Login.cs",
+              "RelativeToolTip": "Views\\Login.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:13:04.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\Login.cs",
+              "RelativeDocumentMoniker": "Views\\Login.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\Login.cs [Design]",
+              "RelativeToolTip": "Views\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:33:41.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FormCommande.cs [Design]",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormCommande.cs",
+              "RelativeDocumentMoniker": "Views\\FormCommande.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormCommande.cs [Design]",
+              "RelativeToolTip": "Views\\FormCommande.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T10:06:23.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Session.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Models\\Session.cs",
+              "RelativeDocumentMoniker": "Models\\Session.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Models\\Session.cs",
+              "RelativeToolTip": "Models\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T15:12:40.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Produit.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Models\\Produit.cs",
+              "RelativeDocumentMoniker": "Models\\Produit.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Models\\Produit.cs",
+              "RelativeToolTip": "Models\\Produit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:06:00.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FormAjoutProduit.cs [Design]",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutProduit.cs",
+              "RelativeDocumentMoniker": "Views\\FormAjoutProduit.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutProduit.cs [Design]",
+              "RelativeToolTip": "Views\\FormAjoutProduit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T10:43:49.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Controller\\ClientController.cs",
+              "RelativeDocumentMoniker": "Controller\\ClientController.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Controller\\ClientController.cs",
+              "RelativeToolTip": "Controller\\ClientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T17:07:03.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DashContainer.Designer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\DashContainer.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\DashContainer.Designer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\DashContainer.Designer.cs",
+              "RelativeToolTip": "Views\\DashContainer.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T09:56:14.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FormAjoutProduit.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutProduit.cs",
+              "RelativeDocumentMoniker": "Views\\FormAjoutProduit.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\FormAjoutProduit.cs",
+              "RelativeToolTip": "Views\\FormAjoutProduit.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T18:17:54.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Dashboard.Designer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\Dashboard.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\Dashboard.Designer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\Dashboard.Designer.cs",
+              "RelativeToolTip": "Views\\Dashboard.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T05:58:57.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Models\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "Models\\Utilisateur.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Models\\Utilisateur.cs",
+              "RelativeToolTip": "Models\\Utilisateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T13:55:09.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Sign_up.cs [Design]",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\Sign_up.cs",
+              "RelativeDocumentMoniker": "Views\\Sign_up.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\Sign_up.cs [Design]",
+              "RelativeToolTip": "Views\\Sign_up.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T04:24:44.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Sign_up.Designer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\Sign_up.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\Sign_up.Designer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\Sign_up.Designer.cs",
+              "RelativeToolTip": "Views\\Sign_up.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T12:25:12.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Login.Designer.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\Login.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\Login.Designer.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\Login.Designer.cs",
+              "RelativeToolTip": "Views\\Login.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAEB5wBAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:31:51.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Sign_up.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\Sign_up.cs",
+              "RelativeDocumentMoniker": "Views\\Sign_up.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\Sign_up.cs",
+              "RelativeToolTip": "Views\\Sign_up.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAAHgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:13:22.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MagasinVetementsApp.AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\obj\\Debug\\net472\\MagasinVetementsApp.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net472\\MagasinVetementsApp.AssemblyInfo.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\obj\\Debug\\net472\\MagasinVetementsApp.AssemblyInfo.cs",
+              "RelativeToolTip": "obj\\Debug\\net472\\MagasinVetementsApp.AssemblyInfo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:29:18.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "projetC",
+              "DocumentMoniker": "D:\\projetC",
+              "RelativeDocumentMoniker": "..\\..\\projetC",
+              "ToolTip": "D:\\projetC",
+              "RelativeToolTip": "..\\..\\projetC",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-09T14:30:06.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Login.resx",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Views\\Login.resx",
+              "RelativeDocumentMoniker": "Views\\Login.resx",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Views\\Login.resx",
+              "RelativeToolTip": "Views\\Login.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-07-10T11:35:44.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ClientService.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Models\\ClientService.cs",
+              "RelativeDocumentMoniker": "Models\\ClientService.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Models\\ClientService.cs",
+              "RelativeToolTip": "Models\\ClientService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T13:51:30.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CommandeService.cs",
+              "DocumentMoniker": "D:\\projetC#\\MagasinVetementsApp\\Models\\CommandeService.cs",
+              "RelativeDocumentMoniker": "Models\\CommandeService.cs",
+              "ToolTip": "D:\\projetC#\\MagasinVetementsApp\\Models\\CommandeService.cs",
+              "RelativeToolTip": "Models\\CommandeService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwHsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T11:47:22.95Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
